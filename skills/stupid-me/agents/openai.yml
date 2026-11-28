@@ -1,0 +1,7 @@
+interface:
+  display_name: "Stupid Me"
+  short_description: "Plain-language rewrite with beginner glossary and example scenarios for every term"
+  default_prompt: "Use $stupid-me to rewrite this answer in plain language with a glossary."
+
+policy:
+  allow_implicit_invocation: true
